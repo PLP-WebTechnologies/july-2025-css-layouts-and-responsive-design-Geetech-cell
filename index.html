@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clear Layout Example</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+/* Reset and base styles */
+* {
+    box-sizing: border-box; /* Intentionally set globally to include padding/border in width/height */
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px; /* Outer padding for the body to create space from the viewport edges */
+}
+
+/* Container with grid layout */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Responsive grid */
+    gap: 20px; /* Clear spacing between grid items (uses grid-gap, which is shorthand for row/column gaps) */
+    max-width: 1200px;
+    margin: 0 auto; /* Center the container horizontally with auto margins */
+    padding: 20px; /* Inner padding for the container */
+    border: 1px solid #ddd; /* Subtle border to define the container */
+    background-color: #fff;
+    border-radius: 8px; /* Rounded corners for aesthetics */
+}
+
+/* Individual cards */
+.card {
+    padding: 15px; /* Inner padding for content spacing */
+    border: 2px solid #007bff; /* Clear border with color for visibility */
+    border-radius: 5px;
+    background-color: #e9ecef;
+    margin: 0; /* No additional margins needed due to grid gap */
+}
+
+.card h2 {
+    margin-bottom: 10px; /* Vertical margin for spacing below heading */
+    padding-bottom: 5px; /* Extra padding if needed, but kept minimal */
+    border-bottom: 1px dashed #ccc; /* Dashed border for separation */
+}
+
+.card p {
+    margin: 0; /* Reset margins on paragraphs for tight control */
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h2>Card 1</h2>
+            <p>This is some content inside the card.</p>
+        </div>
+        <div class="card">
+            <h2>Card 2</h2>
+            <p>More content here with a bit more text to show padding behavior.</p>
+        </div>
+        <div class="card">
+            <h2>Card 3</h2>
+            <p>Short content.</p>
+        </div>
+    </div>
+</body>
+</html>
